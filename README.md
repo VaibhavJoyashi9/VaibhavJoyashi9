@@ -16,7 +16,7 @@
 - 🤖 Building AI-integrated solutions — **QuizGenAI**, **AI Grievance Resolver**
 - 🎨 Ask me about **Web Development, UI/UX Design, Testing & QA**
 - 📬 Reach out to me at: **vaibhavjoyashi.work@gmail.com**
-- 📄 Dive into my experiences with my **Resume**: [here](https://drive.google.com/file/d/1JgqQuRbgrYFQ9I5ISal-uXUEMy3_AlbE/view?usp=drive_link)
+- 📄 Dive into my experiences with my **Resume**: [here](https://drive.google.com/file/d/1sRrl8QRqHceyNaYXfcevEsblDj-aR2VZ/view?usp=sharing)
 - ⚡ Fun fact: I secured **1st Rank** in a State-Level Gaming Competition!
 
 ---
